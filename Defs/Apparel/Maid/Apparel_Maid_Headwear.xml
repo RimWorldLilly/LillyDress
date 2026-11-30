@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ZXCostumesApparelBase_Lilly">
+    <defName>ZA_Maidheaddress_Lilly</defName>
+    <label>Maid Headwear Lilly</label>
+    <description>Maid Headwear Lilly</description>
+    <recipeMaker>
+      <displayPriority>20</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Luna/ZA_Maidheaddress</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Luna/ZA_Maidheaddress</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelBase_Lilly">
+    <defName>Apparel_Maid_headdress_Lilly</defName>
+    <label>maid headdress Lilly</label>
+    <description>maid headdress</description>
+    <recipeMaker>
+      <displayPriority>205</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Classic/Maid_Headdress_Helmet</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Classic/Maid_Headdress_Helmet</wornGraphicPath>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+</Defs>

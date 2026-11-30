@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef Name="ZXCostumesApparelBase_Lilly" ParentName="ApparelMakeableBase" Abstract="True">
+    <useHitPoints>true</useHitPoints>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <tradeability>Sellable</tradeability>
+    <techLevel>Medieval</techLevel>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li>
+        <compClass>CompColorable</compClass>
+      </li>
+    </comps>
+    <statBases>
+      <WorkToMake>1</WorkToMake>
+      <MaxHitPoints>10000</MaxHitPoints>
+      <Mass>0</Mass>
+      <Beauty>10</Beauty>
+      <EquipDelay>0</EquipDelay>
+    </statBases>
+    <apparel>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <wearPerDay>0</wearPerDay>
+      <gender>Female</gender>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>Royal</li>
+        <li>RoyalTier2</li>
+        <li>RoyalTier3</li>
+        <li>RoyalTier5</li>
+        <li>RoyalTier6</li>
+        <li>RoyalTier7</li>
+      </tags>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(1,1,1,1)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <tradeTags>
+      <li>BasicClothing</li>
+      <li>Clothing</li>
+      <li>Armor</li>
+    </tradeTags>
+    <tickerType>Normal</tickerType>
+    <thingCategories Inherit="False">
+      <li>Lilly_Costumes_Category</li>
+    </thingCategories>
+  </ThingDef>
+</Defs>

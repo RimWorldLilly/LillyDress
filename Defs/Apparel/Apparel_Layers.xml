@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ApparelLayerDef>
+    <defName>Lilly_Layer_Outer</defName>
+    <label>Lilly Outer</label>
+    <drawOrder>35</drawOrder>
+  </ApparelLayerDef>
+</Defs>

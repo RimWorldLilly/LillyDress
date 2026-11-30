@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ZXCostumesApparelBase_Lilly">
+    <defName>ZA_Maid_L_Lilly</defName>
+    <label>Maid dress Luna Lilly</label>
+    <description>Maid dress Luna Lilly</description>
+    <recipeMaker>
+      <displayPriority>20</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Luna/ZA_Maid_L</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Luna/ZA_Maid_L</wornGraphicPath>
+      <layers>
+        <li>Lilly_Layer_Outer</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Neck</li>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>LeftHand</li>
+        <li>RightHand</li>
+        <li>Legs</li>
+        <li>Feet</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelBase_Lilly">
+    <defName>Apparel_Maid_lilly</defName>
+    <label>maid dress Lilly</label>
+    <description>maid dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Classic/Maid</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Classic/Maid</wornGraphicPath>
+      <layers>
+        <li>Lilly_Layer_Outer</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Neck</li>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>LeftHand</li>
+        <li>RightHand</li>
+        <li>Legs</li>
+        <li>Feet</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+</Defs>

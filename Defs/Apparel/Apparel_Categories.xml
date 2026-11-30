@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingCategoryDef>
+    <defName>Lilly_Costumes_Category</defName>
+    <label>Lilly Costumes</label>
+    <parent>Apparel</parent>
+  </ThingCategoryDef>
+</Defs>
