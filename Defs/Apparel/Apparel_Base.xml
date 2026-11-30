@@ -26,6 +26,8 @@
       <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
       <ArmorRating_Blunt>1.0</ArmorRating_Blunt>
       <ArmorRating_Heat>1.0</ArmorRating_Heat>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
     </statBases>
     <apparel>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
