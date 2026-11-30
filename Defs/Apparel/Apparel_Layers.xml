@@ -3,6 +3,6 @@
   <ApparelLayerDef>
     <defName>Lilly_Layer_Outer</defName>
     <label>Lilly Outer</label>
-    <drawOrder>35</drawOrder>
+    <drawOrder>299</drawOrder>
   </ApparelLayerDef>
 </Defs>
