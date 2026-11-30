@@ -21,6 +21,11 @@
       <Mass>0</Mass>
       <Beauty>10</Beauty>
       <EquipDelay>0</EquipDelay>
+      <Insulation_Cold>100</Insulation_Cold>
+      <Insulation_Heat>100</Insulation_Heat>
+      <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
+      <ArmorRating_Blunt>1.0</ArmorRating_Blunt>
+      <ArmorRating_Heat>1.0</ArmorRating_Heat>
     </statBases>
     <apparel>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
