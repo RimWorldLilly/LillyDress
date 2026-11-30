@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ThingCategoryDef>
-    <defName>ZX_Costumes_Category</defName>
-    <label>ZX‘ Costumes</label>
+    <defName>Lilly_Costumes_Category</defName>
+    <label>Lilly Costumes</label>
     <parent>Apparel</parent>
   </ThingCategoryDef>
   <ThingDef Name="ZXCostumesApparelBase_Lilly" Abstract="True">
@@ -61,7 +61,7 @@
     </tradeTags>
     <tickerType>Normal</tickerType>
     <thingCategories Inherit="false">
-      <li>ZX_Costumes_Category</li>
+      <li>Lilly_Costumes_Category</li>
     </thingCategories>
     <recipeMaker>
       <workSpeedStat>GeneralLaborSpeed</workSpeedStat>

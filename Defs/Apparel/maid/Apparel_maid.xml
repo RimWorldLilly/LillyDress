@@ -56,8 +56,8 @@
     <tradeTags>
       <li>BasicClothing</li>
     </tradeTags>
-    <thingCategories>
-      <li>Apparel</li>
+    <thingCategories Inherit="false">
+      <li>Lilly_Costumes_Category</li>
     </thingCategories>
   </ThingDef>
   

@@ -39,8 +39,8 @@
         <li>Overhead</li>
       </layers>
     </apparel>
-    <thingCategories>
-      <li>Headgear</li>
+    <thingCategories Inherit="false">
+      <li>Lilly_Costumes_Category</li>
     </thingCategories>
     <tradeTags>
       <li>BasicClothing</li>
