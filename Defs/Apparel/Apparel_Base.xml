@@ -29,6 +29,9 @@
       <Flammability>0</Flammability>
       <DeteriorationRate>0</DeteriorationRate>
     </statBases>
+    <equippedStatOffsets>      
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+    </equippedStatOffsets>
     <apparel>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
       <wearPerDay>0</wearPerDay>
