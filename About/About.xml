@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <ModMetaData>
     <name>Lilly Clothes</name>
     <author>Lilly</author>
@@ -6,6 +6,8 @@
     <supportedVersions>        
         <li>1.7</li>
     </supportedVersions>
-<description>Lilly's clothing mod</description>
+<description>Lilly's clothing mod
 
-</ModMetaData>
+개인적으로 쓸려고 만든</description>
+
+<modVersion>1.0.0</modVersion></ModMetaData>
