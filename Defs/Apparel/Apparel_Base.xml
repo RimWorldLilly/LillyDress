@@ -30,7 +30,10 @@
       <DeteriorationRate>0</DeteriorationRate>
     </statBases>
     <equippedStatOffsets>      
+       <!-- 진공 저항 +1 -->
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+      <!-- 이동속도 증가 -->
+      <MoveSpeed>100</MoveSpeed>
     </equippedStatOffsets>
     <apparel>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
