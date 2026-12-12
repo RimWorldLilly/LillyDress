@@ -31,8 +31,8 @@
       <DeteriorationRate>0</DeteriorationRate>
     </statBases>
     <equippedStatOffsets>
-      <!-- 모든 릴리 의류: 환경 독성 저항 100% -->
-      <ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+      <!-- 모든 릴리 의류: 환경 독성 저항 80% -->
+      <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
       <!-- Odyssey 진공 저항 -->
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
       <!-- 이동속도 증가 -->
