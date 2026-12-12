@@ -48,7 +48,7 @@
   <ThingDef MayRequire="Ludeon.RimWorld.Biotech" ParentName="ZA_Maidheaddress_Lilly">
     <defName>ZA_Maidheaddress_GasMask_Lilly</defName>
     <label>maid gas mask Lilly</label>
-    <description>A full-face gas mask variant of Lilly's maid headwear. Provides 80% toxic environment resistance and prevents tox gas irritants from entering through the eyes and mouth.</description>
+    <description>A full-face gas mask variant of Lilly's maid headwear. Provides 100% toxic environment resistance and prevents tox gas irritants from entering through the eyes and mouth.</description>
     <graphicData>
       <texPath>Things/Headgear/GasMask/GasMask</texPath>
       <graphicClass>Graphic_Multi</graphicClass>

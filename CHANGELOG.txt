@@ -1,3 +1,6 @@
+v1.2.15
+- Corrected shared apparel and gas-mask descriptions to reflect the common base's 100% toxic environment resistance.
+
 v1.2.14
 - Added five separate maid apparel items: headband, face mask, blouse, skirt, and apron.
 - Headband and face mask inherit the shared headwear base; blouse, skirt, and apron inherit the shared clothing base.
