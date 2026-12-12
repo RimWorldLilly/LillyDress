@@ -32,7 +32,7 @@
     </statBases>
     <equippedStatOffsets>
       <!-- 모든 릴리 의류: 환경 독성 저항 80% -->
-      <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+      <ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
       <!-- Odyssey 진공 저항 -->
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
       <!-- 이동속도 증가 -->
@@ -66,7 +66,7 @@
     <apparel>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
       <wearPerDay>0</wearPerDay>
-      <gender>Female</gender>
+      <!-- <gender>Female</gender> -->
       <shellRenderedBehindHead>true</shellRenderedBehindHead>
       <developmentalStageFilter>Adult</developmentalStageFilter>
       <useWornGraphicMask>true</useWornGraphicMask>
@@ -82,7 +82,11 @@
         <li>Overhead</li>
       </layers>
       <bodyPartGroups>
+        <li>FullHead</li>
         <li>UpperHead</li>
+        <li>Eyes</li>
+        <li>Mouth</li>
+        <li>Teeth</li>
       </bodyPartGroups>
     </apparel>
   </ThingDef>
@@ -92,7 +96,7 @@
     <apparel>
       <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
       <wearPerDay>0</wearPerDay>
-      <gender>Female</gender>
+      <!-- <gender>Female</gender> -->
       <shellRenderedBehindHead>true</shellRenderedBehindHead>
       <developmentalStageFilter>Adult</developmentalStageFilter>
       <useWornGraphicMask>true</useWornGraphicMask>
@@ -112,8 +116,11 @@
         <li>Torso</li>
         <li>Shoulders</li>
         <li>Arms</li>
+        <li>Hands</li>
         <li>LeftHand</li>
         <li>RightHand</li>
+        <li>MiddleFingers</li>
+        <li>Waist</li>
         <li>Legs</li>
         <li>Feet</li>
       </bodyPartGroups>
