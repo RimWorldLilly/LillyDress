@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <ApparelLayerDef>
+    <defName>Lilly_Layer_Bottom</defName>
+    <label>Lilly Bottom</label>
+    <drawOrder>298</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
     <defName>Lilly_Layer_Outer</defName>
     <label>Lilly Outer</label>
     <drawOrder>299</drawOrder>
+  </ApparelLayerDef>
+  <ApparelLayerDef>
+    <defName>Lilly_Layer_Apron</defName>
+    <label>Lilly Apron</label>
+    <drawOrder>300</drawOrder>
   </ApparelLayerDef>
 </Defs>

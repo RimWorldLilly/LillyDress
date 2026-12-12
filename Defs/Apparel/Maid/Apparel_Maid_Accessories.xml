@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Headband: uses the shared headwear base and covers only the upper head. -->
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>ZA_MaidHeadband_Lilly</defName>
+    <label>maid headband Lilly</label>
+    <description>A frilled maid headband with dark ribbon ties.</description>
+    <recipeMaker><displayPriority>210</displayPriority></recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Accessories/MaidHeadband</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.2</uiIconScale>
+    <costList><Cloth>1</Cloth></costList>
+    <apparel>
+      <layers Inherit="False"><li>Overhead</li></layers>
+      <bodyPartGroups Inherit="False"><li>UpperHead</li></bodyPartGroups>
+      <wornGraphicPath>Apparel/Maid/Accessories/MaidHeadband</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <!-- Face mask: covers the mouth so it can be worn together with the headband. -->
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>ZA_MaidMask_Lilly</defName>
+    <label>maid face mask Lilly</label>
+    <description>A white frilled face mask with dark ribbon ties.</description>
+    <recipeMaker><displayPriority>211</displayPriority></recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Accessories/MaidMask</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.1</uiIconScale>
+    <costList><Cloth>1</Cloth></costList>
+    <apparel>
+      <layers Inherit="False"><li>EyeCover</li></layers>
+      <bodyPartGroups Inherit="False"><li>Mouth</li></bodyPartGroups>
+      <wornGraphicPath>Apparel/Maid/Accessories/MaidMask</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <!-- Blouse: shared clothing base; neck, torso, shoulders, and arms only. -->
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>ZA_MaidTop_Lilly</defName>
+    <label>maid blouse Lilly</label>
+    <description>A white and navy maid blouse with puff sleeves, frills, and a dark chest bow.</description>
+    <recipeMaker><displayPriority>212</displayPriority></recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Accessories/MaidTop</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList><Cloth>1</Cloth></costList>
+    <apparel>
+      <layers Inherit="False"><li>Lilly_Layer_Outer</li></layers>
+      <bodyPartGroups Inherit="False">
+        <li>Neck</li><li>Torso</li><li>Shoulders</li><li>Arms</li>
+      </bodyPartGroups>
+      <wornGraphicPath>Apparel/Maid/Accessories/MaidTop</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <!-- Skirt: separate lower-body layer, so it can be worn with the blouse and apron. -->
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>ZA_MaidBottom_Lilly</defName>
+    <label>maid skirt Lilly</label>
+    <description>A navy maid skirt with a white layered ruffle hem and a large bow.</description>
+    <recipeMaker><displayPriority>213</displayPriority></recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Accessories/MaidBottom</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList><Cloth>1</Cloth></costList>
+    <apparel>
+      <layers Inherit="False"><li>Lilly_Layer_Bottom</li></layers>
+      <bodyPartGroups Inherit="False"><li>Waist</li><li>Legs</li></bodyPartGroups>
+      <wornGraphicPath>Apparel/Maid/Accessories/MaidBottom</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+  <!-- Apron: distinct outer layer, so it can be layered over the blouse and skirt. -->
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>ZA_MaidApron_Lilly</defName>
+    <label>maid apron Lilly</label>
+    <description>A white frilled maid apron with dark side ribbons and a layered hem.</description>
+    <recipeMaker><displayPriority>214</displayPriority></recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Accessories/MaidApron</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList><Cloth>1</Cloth></costList>
+    <apparel>
+      <layers Inherit="False"><li>Lilly_Layer_Apron</li></layers>
+      <bodyPartGroups Inherit="False"><li>Torso</li><li>Waist</li></bodyPartGroups>
+      <wornGraphicPath>Apparel/Maid/Accessories/MaidApron</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+</Defs>

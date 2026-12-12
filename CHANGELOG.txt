@@ -1,4 +1,8 @@
+v1.2.14
+- Added five separate maid apparel items: headband, face mask, blouse, skirt, and apron.
+- Headband and face mask inherit the shared headwear base; blouse, skirt, and apron inherit the shared clothing base.
+- Added separate skirt and apron layers so all three clothing pieces can be worn together.
+- Added separate transparent texture assets for all five pieces.
+
 v1.1.12
 - Set shared toxic environment resistance to 80%, matching the standard gas-mask resistance value.
-
-[object Object]
