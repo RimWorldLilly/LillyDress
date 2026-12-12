@@ -1,1 +1,7 @@
+v1.1.11
+- Add a Biotech gas-mask variant inheriting Lilly maid headwear without inheriting Apparel_GasMask.
+- Add a Miho_Special-layer headwear variant when Miho is installed.
+- Add 100% ToxicEnvironmentResistance and Biotech tox gas exposure immunity to the shared Lilly apparel base.
+- Split shared apparel defaults into abstract headwear and clothing bases.
+
 v1.0.0

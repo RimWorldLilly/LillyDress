@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef ParentName="ZXCostumesApparelBase_Lilly">
+  <!-- 기본 루나 메이드 머리띠: 다른 머리 아이템의 상속 부모로 사용 -->
+  <ThingDef Name="ZA_Maidheaddress_Lilly" ParentName="ZXCostumesApparelHeadBase_Lilly">
     <defName>ZA_Maidheaddress_Lilly</defName>
     <label>Maid Headwear Lilly</label>
     <description>Maid Headwear Lilly</description>
@@ -18,16 +19,10 @@
     </costList>
     <apparel>
       <wornGraphicPath>Apparel/Maid/Luna/ZA_Maidheaddress</wornGraphicPath>
-      <layers>
-        <li>Overhead</li>
-      </layers>
-      <bodyPartGroups>
-        <li>UpperHead</li>
-      </bodyPartGroups>
     </apparel>
   </ThingDef>
 
-  <ThingDef ParentName="ZXCostumesApparelBase_Lilly">
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
     <defName>Apparel_Maid_headdress_Lilly</defName>
     <label>maid headdress Lilly</label>
     <description>maid headdress</description>
@@ -46,12 +41,41 @@
     </costList>
     <apparel>
       <wornGraphicPath>Apparel/Maid/Classic/Maid_Headdress_Helmet</wornGraphicPath>
-      <layers>
-        <li>Overhead</li>
+    </apparel>
+  </ThingDef>
+
+  <!-- Biotech 방독면: Apparel_GasMask Def를 상속하지 않고 외형 리소스만 재사용 -->
+  <ThingDef MayRequire="Ludeon.RimWorld.Biotech" ParentName="ZA_Maidheaddress_Lilly">
+    <defName>ZA_Maidheaddress_GasMask_Lilly</defName>
+    <label>maid gas mask Lilly</label>
+    <description>A full-face gas mask variant of Lilly's maid headwear. Provides full toxic environment resistance and prevents tox gas irritants from entering through the eyes and mouth.</description>
+    <graphicData>
+      <texPath>Things/Headgear/GasMask/GasMask</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.2</uiIconScale>
+    <apparel>
+      <wornGraphicPath>Things/Headgear/GasMask/GasMask</wornGraphicPath>
+      <layers Inherit="False">
+        <li>EyeCover</li>
       </layers>
-      <bodyPartGroups>
-        <li>UpperHead</li>
+      <bodyPartGroups Inherit="False">
+        <li>FullHead</li>
       </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+
+  <!-- Miho 전용 레이어를 사용하는 머리띠 변형 -->
+  <ThingDef MayRequire="miho.fortifiedoutremer.git.github" ParentName="ZA_Maidheaddress_Lilly">
+    <defName>ZA_Maidheaddress_MihoSpecial_Lilly</defName>
+    <label>maid headwear Lilly (Miho Special)</label>
+    <description>A special-layer variant of Lilly's maid headwear that can be worn with other overhead headwear.</description>
+    <apparel>
+      <layers Inherit="False">
+        <li>Miho_Special</li>
+      </layers>
     </apparel>
   </ThingDef>
 </Defs>

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
+  <!-- 모든 릴리 의류의 공통 기반 -->
   <ThingDef Name="ZXCostumesApparelBase_Lilly" ParentName="ApparelMakeableBase" Abstract="True">
     <useHitPoints>true</useHitPoints>
     <generateCommonality>0</generateCommonality>
@@ -29,27 +30,17 @@
       <Flammability>0</Flammability>
       <DeteriorationRate>0</DeteriorationRate>
     </statBases>
-    <equippedStatOffsets>      
-       <!-- 진공 저항 +1 -->
+    <equippedStatOffsets>
+      <!-- 모든 릴리 의류: 환경 독성 저항 100% -->
+      <ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+      <!-- Odyssey 진공 저항 -->
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
       <!-- 이동속도 증가 -->
       <MoveSpeed>100</MoveSpeed>
     </equippedStatOffsets>
     <apparel>
-      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
-      <wearPerDay>0</wearPerDay>
-      <gender>Female</gender>
-      <shellRenderedBehindHead>true</shellRenderedBehindHead>
-      <developmentalStageFilter>Adult</developmentalStageFilter>
-      <useWornGraphicMask>true</useWornGraphicMask>
-      <tags>
-        <li>Royal</li>
-        <li>RoyalTier2</li>
-        <li>RoyalTier3</li>
-        <li>RoyalTier5</li>
-        <li>RoyalTier6</li>
-        <li>RoyalTier7</li>
-      </tags>
+      <!-- Biotech 독성 가스의 눈/입 자극 노출 면역 -->
+      <immuneToToxGasExposure MayRequire="Ludeon.RimWorld.Biotech">true</immuneToToxGasExposure>
     </apparel>
     <colorGenerator Class="ColorGenerator_Options">
       <options>
@@ -68,5 +59,64 @@
     <thingCategories Inherit="False">
       <li>Lilly_Costumes_Category</li>
     </thingCategories>
+  </ThingDef>
+
+  <!-- 머리 장비 공통 기반 -->
+  <ThingDef Name="ZXCostumesApparelHeadBase_Lilly" ParentName="ZXCostumesApparelBase_Lilly" Abstract="True">
+    <apparel>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <wearPerDay>0</wearPerDay>
+      <gender>Female</gender>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>Royal</li>
+        <li>RoyalTier2</li>
+        <li>RoyalTier3</li>
+        <li>RoyalTier5</li>
+        <li>RoyalTier6</li>
+        <li>RoyalTier7</li>
+      </tags>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <bodyPartGroups>
+        <li>UpperHead</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+
+  <!-- 드레스 및 의류 공통 기반 -->
+  <ThingDef Name="ZXCostumesApparelClothingBase_Lilly" ParentName="ZXCostumesApparelBase_Lilly" Abstract="True">
+    <apparel>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <wearPerDay>0</wearPerDay>
+      <gender>Female</gender>
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>Royal</li>
+        <li>RoyalTier2</li>
+        <li>RoyalTier3</li>
+        <li>RoyalTier5</li>
+        <li>RoyalTier6</li>
+        <li>RoyalTier7</li>
+      </tags>
+      <layers>
+        <li>Lilly_Layer_Outer</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Neck</li>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>LeftHand</li>
+        <li>RightHand</li>
+        <li>Legs</li>
+        <li>Feet</li>
+      </bodyPartGroups>
+    </apparel>
   </ThingDef>
 </Defs>
