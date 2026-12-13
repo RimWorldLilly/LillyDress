@@ -16,7 +16,7 @@
     <costList><Cloth>1</Cloth></costList>
     <apparel>
       <layers Inherit="False"><li>Overhead</li></layers>
-      <bodyPartGroups Inherit="False"><li>UpperHead</li></bodyPartGroups>
+      <!-- <bodyPartGroups Inherit="False"><li>UpperHead</li></bodyPartGroups> -->
       <wornGraphicPath>Apparel/Maid/Accessories/MaidHeadband</wornGraphicPath>
     </apparel>
   </ThingDef>
@@ -36,7 +36,7 @@
     <costList><Cloth>1</Cloth></costList>
     <apparel>
       <layers Inherit="False"><li>EyeCover</li></layers>
-      <bodyPartGroups Inherit="False"><li>Eyes</li></bodyPartGroups>
+      <!-- <bodyPartGroups Inherit="False"><li>Eyes</li></bodyPartGroups> -->
       <wornGraphicPath>Apparel/Maid/Accessories/MaidMask</wornGraphicPath>
     </apparel>
   </ThingDef>
@@ -55,9 +55,9 @@
     <costList><Cloth>1</Cloth></costList>
     <apparel>
       <layers Inherit="False"><li>Lilly_Layer_Outer</li></layers>
-      <bodyPartGroups Inherit="False">
+      <!-- <bodyPartGroups Inherit="False">
         <li>Neck</li><li>Torso</li><li>Shoulders</li><li>Arms</li>
-      </bodyPartGroups>
+      </bodyPartGroups> -->
       <wornGraphicPath>Apparel/Maid/Accessories/MaidTop</wornGraphicPath>
     </apparel>
   </ThingDef>
@@ -76,7 +76,7 @@
     <costList><Cloth>1</Cloth></costList>
     <apparel>
       <layers Inherit="False"><li>Lilly_Layer_Bottom</li></layers>
-      <bodyPartGroups Inherit="False"><li>Waist</li><li>Legs</li></bodyPartGroups>
+      <!-- <bodyPartGroups Inherit="False"><li>Waist</li><li>Legs</li></bodyPartGroups> -->
       <wornGraphicPath>Apparel/Maid/Accessories/MaidBottom</wornGraphicPath>
     </apparel>
   </ThingDef>
@@ -95,7 +95,7 @@
     <costList><Cloth>1</Cloth></costList>
     <apparel>
       <layers Inherit="False"><li>Lilly_Layer_Apron</li></layers>
-      <bodyPartGroups Inherit="False"><li>Torso</li><li>Waist</li></bodyPartGroups>
+      <!-- <bodyPartGroups Inherit="False"><li>Torso</li><li>Waist</li></bodyPartGroups> -->
       <wornGraphicPath>Apparel/Maid/Accessories/MaidApron</wornGraphicPath>
     </apparel>
   </ThingDef>

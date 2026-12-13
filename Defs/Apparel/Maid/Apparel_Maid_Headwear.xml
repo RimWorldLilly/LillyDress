@@ -61,9 +61,9 @@
       <layers Inherit="False">
         <li>EyeCover</li>
       </layers>
-      <bodyPartGroups Inherit="False">
+      <!-- <bodyPartGroups Inherit="False">
         <li>FullHead</li>
-      </bodyPartGroups>
+      </bodyPartGroups> -->
     </apparel>
   </ThingDef>
 
