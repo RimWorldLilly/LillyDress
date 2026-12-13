@@ -44,6 +44,50 @@
     </apparel>
   </ThingDef>
 
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>Apparel_Lilly_BlueHeadDress</defName>
+    <label>Lilly Blue Headdress</label>
+    <description>Blue Headdress</description>
+    <recipeMaker>
+      <displayPriority>205</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_BlueHeadDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_BlueHeadDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>Apparel_Lilly_RedHeadDress</defName>
+    <label>Lilly Red Headdress</label>
+    <description>Red Headdress</description>
+    <recipeMaker>
+      <displayPriority>205</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_RedHeadDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_RedHeadDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
   <!-- Biotech 방독면: Apparel_GasMask Def를 상속하지 않고 외형 리소스만 재사용 -->
   <ThingDef MayRequire="Ludeon.RimWorld.Biotech" ParentName="ZA_Maidheaddress_Lilly">
     <defName>ZA_Maidheaddress_GasMask_Lilly</defName>

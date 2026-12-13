@@ -84,4 +84,68 @@
     </apparel>
   </ThingDef>
 
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_BlueDress</defName>
+    <label>Lilly blue dress</label>
+    <description>Blue dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_BlueDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_BlueDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_RedDress</defName>
+    <label>Lilly red dress</label>
+    <description>Red dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_RedDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_RedDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_GreenDress</defName>
+    <label>Lilly green dress</label>
+    <description>Green dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_GreenDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_GreenDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
 </Defs>

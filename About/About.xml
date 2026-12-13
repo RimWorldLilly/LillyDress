@@ -16,6 +16,19 @@
 https://steamcommunity.com/sharedfiles/filedetails/?id=3713881878
 https://steamcommunity.com/sharedfiles/filedetails/?id=1498756997
 https://steamcommunity.com/sharedfiles/filedetails/?id=3724806947
+
+
+림월드(RimWorld)의 바디와 헤드 베이스에 맞춰 제작한 고딕 로리타 의상 스프라이트 시트입니다.
+    디자인 및 구성:
+        팔 제거: 림월드 폰 형태에 맞춰 팔/소매를 없애고 토르소 형태에 완전히 밀착되도록 디자인
+        색상 구성: 단조로움을 피해 딥 와인 레드(버건디), 블랙, 화이트/아이보리의 3색 조합
+        두꺼운 외곽선: RimWorld 특유의 두툼한 2D 게임 스프라이트 외곽선 스타일 적용
+        배경 투명화: 배경을 완전히 투명하게 처리
+        4분할 구성:
+            FRONT ENSEMBLE: 헤드 장식과 옷을 착용한 전면 상태
+            FRONT (SOUTH): 전면 의상 단독 스프라이트
+            SIDE (EAST): 우측면 의상 단독 스프라이트
+            BACK (NORTH): 후면 의상 단독 스프라이트 (코르셋 레이싱 및 백 리본)
 </description>
   <loadAfter>
     <li>miho.fortifiedoutremer.git.github</li>
