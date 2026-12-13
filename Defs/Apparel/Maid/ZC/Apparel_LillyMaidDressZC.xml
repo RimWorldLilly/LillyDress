@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>LillyMaidDressZC</defName>
+    <label>Lolita maid dress ZC</label>
+    <description>A navy and white Lolita maid dress with gold trim and a lace apron.</description>
+    <recipeMaker>
+      <displayPriority>211</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/ZC/LillyMaidDressZC</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/ZC/LillyMaidDressZC</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>LillyMaidHeaddressZC</defName>
+    <label>Lolita maid headdress ZC</label>
+    <description>A white lace maid headdress with a navy bow and gold trim.</description>
+    <recipeMaker>
+      <displayPriority>211</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/ZC/LillyMaidHeaddressZC</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/ZC/LillyMaidHeaddressZC</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+</Defs>
