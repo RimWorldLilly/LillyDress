@@ -23,8 +23,8 @@
   <!-- Face mask: covers the mouth so it can be worn together with the headband. -->
   <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
     <defName>ZA_MaidMask_Lilly</defName>
-    <label>maid face mask Lilly</label>
-    <description>A white frilled face mask with dark ribbon ties.</description>
+    <label>maid transparent goggles Lilly</label>
+    <description>Clear, glossy maid goggles with a faint blue tint, frilled trim, and dark ribbon ties. The face and mouth remain visible.</description>
     <recipeMaker><displayPriority>211</displayPriority></recipeMaker>
     <graphicData>
       <texPath>Apparel/Maid/Accessories/MaidMask</texPath>
@@ -36,7 +36,7 @@
     <costList><Cloth>1</Cloth></costList>
     <apparel>
       <layers Inherit="False"><li>EyeCover</li></layers>
-      <bodyPartGroups Inherit="False"><li>Mouth</li></bodyPartGroups>
+      <bodyPartGroups Inherit="False"><li>Eyes</li></bodyPartGroups>
       <wornGraphicPath>Apparel/Maid/Accessories/MaidMask</wornGraphicPath>
     </apparel>
   </ThingDef>

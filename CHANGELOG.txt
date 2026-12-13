@@ -1,3 +1,7 @@
+v1.2.16
+- Replaced the opaque cloth face mask artwork with clear transparent goggles.
+- Changed the item to cover the Eyes body part group only; the mouth and lower face remain uncovered.
+
 v1.2.15
 - Corrected shared apparel and gas-mask descriptions to reflect the common base's 100% toxic environment resistance.
 
