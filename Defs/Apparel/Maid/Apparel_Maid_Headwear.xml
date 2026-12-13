@@ -50,14 +50,14 @@
     <label>maid gas mask Lilly</label>
     <description>A full-face gas mask variant of Lilly's maid headwear. Provides 100% toxic environment resistance and prevents tox gas irritants from entering through the eyes and mouth.</description>
     <graphicData>
-      <texPath>Things/Headgear/GasMask/GasMask</texPath>
+      <texPath>Apparel/Maid/Accessories/GasMask_Lilly</texPath>
       <graphicClass>Graphic_Multi</graphicClass>
       <shaderType>Cutout</shaderType>
       <color>(1,1,1,1)</color>
     </graphicData>
     <uiIconScale>1.2</uiIconScale>
     <apparel>
-      <wornGraphicPath>Things/Headgear/GasMask/GasMask</wornGraphicPath>
+      <wornGraphicPath>Apparel/Maid/Accessories/GasMask_Lilly</wornGraphicPath>
       <layers Inherit="False">
         <li>EyeCover</li>
       </layers>
