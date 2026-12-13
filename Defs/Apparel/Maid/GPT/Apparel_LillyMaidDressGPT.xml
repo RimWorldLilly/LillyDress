@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>LillyMaidDressGPT</defName>
+    <label>Lolita maid dress GPT</label>
+    <description>A frilled lavender and rose maid dress with a classic apron.</description>
+    <recipeMaker><displayPriority>209</displayPriority></recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/GPT/LillyMaidDressGPT</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList><Cloth>1</Cloth></costList>
+    <apparel><wornGraphicPath>Apparel/Maid/GPT/LillyMaidDressGPT</wornGraphicPath></apparel>
+  </ThingDef>
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>LillyMaidHeaddressGPT</defName>
+    <label>Lolita maid headdress GPT</label>
+    <description>A lace-trimmed lavender maid headdress with a rose ribbon.</description>
+    <recipeMaker><displayPriority>209</displayPriority></recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/GPT/LillyMaidHeaddressGPT</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList><Cloth>1</Cloth></costList>
+    <apparel><wornGraphicPath>Apparel/Maid/GPT/LillyMaidHeaddressGPT</wornGraphicPath></apparel>
+  </ThingDef>
+</Defs>
