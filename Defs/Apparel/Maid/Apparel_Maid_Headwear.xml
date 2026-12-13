@@ -3,8 +3,8 @@
   <!-- 기본 루나 메이드 머리띠: 다른 머리 아이템의 상속 부모로 사용 -->
   <ThingDef Name="ZA_Maidheaddress_Lilly" ParentName="ZXCostumesApparelHeadBase_Lilly">
     <defName>ZA_Maidheaddress_Lilly</defName>
-    <label>Maid Headwear Lilly</label>
-    <description>Maid Headwear Lilly</description>
+    <label>Maid Headwear Luna Lilly</label>
+    <description>Maid Headwear Luna Lilly</description>
     <recipeMaker>
       <displayPriority>20</displayPriority>
     </recipeMaker>

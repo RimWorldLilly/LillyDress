@@ -8,7 +8,15 @@
   </supportedVersions>
   <description>Lilly's clothing mod
 
-개인적으로 쓸려고 만든</description>
+개인적으로 쓸려고 만든
+
+치트 모드이고 백업성으로 올린거
+
+원본 
+https://steamcommunity.com/sharedfiles/filedetails/?id=3713881878
+https://steamcommunity.com/sharedfiles/filedetails/?id=1498756997
+https://steamcommunity.com/sharedfiles/filedetails/?id=3724806947
+</description>
   <loadAfter>
     <li>miho.fortifiedoutremer.git.github</li>
   </loadAfter>

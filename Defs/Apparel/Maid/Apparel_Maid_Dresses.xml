@@ -41,4 +41,47 @@
       <wornGraphicPath>Apparel/Maid/Classic/Maid</wornGraphicPath>
     </apparel>
   </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_ChefMaid_lilly</defName>
+    <label>ChefMaid dress Lilly</label>
+    <description>ChefMaid dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/ChefMaid/ChefMaid</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/ChefMaid/ChefMaid</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_CleanerMaid_lilly</defName>
+    <label>CleanerMaid dress Lilly</label>
+    <description>CleanerMaid dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/CleanerMaid/CleanerMaid</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/CleanerMaid/CleanerMaid</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
 </Defs>
