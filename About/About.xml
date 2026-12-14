@@ -29,6 +29,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3724806947
             FRONT (SOUTH): 전면 의상 단독 스프라이트
             SIDE (EAST): 우측면 의상 단독 스프라이트
             BACK (NORTH): 후면 의상 단독 스프라이트 (코르셋 레이싱 및 백 리본)
+			
+			
+"G:\SteamLibrary\steamapps\common\RimWorld\Mods\LillyDress\Textures\Apparel\Lilly\Lilly_RedHeadDress_Normal_south.png"
+"G:\SteamLibrary\steamapps\common\RimWorld\Mods\LillyDress\Textures\Apparel\Lilly\Lilly_RedHeadDress_Female_east.png"
+"G:\SteamLibrary\steamapps\common\RimWorld\Mods\LillyDress\Textures\Apparel\Lilly\Lilly_RedHeadDress_Female_north.png"
+"G:\SteamLibrary\steamapps\common\RimWorld\Mods\LillyDress\Textures\Apparel\Lilly\Lilly_RedHeadDress_Female_south.png"
+"G:\SteamLibrary\steamapps\common\RimWorld\Mods\LillyDress\Textures\Apparel\Lilly\Lilly_RedHeadDress_Normal_east.png"
+"G:\SteamLibrary\steamapps\common\RimWorld\Mods\LillyDress\Textures\Apparel\Lilly\Lilly_RedHeadDress_Normal_north.png"
 </description>
   <loadAfter>
     <li>miho.fortifiedoutremer.git.github</li>
