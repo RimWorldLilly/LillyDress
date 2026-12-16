@@ -67,6 +67,28 @@
   </ThingDef>
 
   <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>Apparel_Lilly_BlueHeadDress2</defName>
+    <label>Lilly Blue Headdress2</label>
+    <description>Blue Headdress2</description>
+    <recipeMaker>
+      <displayPriority>205</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_BlueHeadDress2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_BlueHeadDress2</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
     <defName>Apparel_Lilly_RedHeadDress</defName>
     <label>Lilly Red Headdress</label>
     <description>Red Headdress</description>
@@ -85,6 +107,50 @@
     </costList>
     <apparel>
       <wornGraphicPath>Apparel/Lilly/Lilly_RedHeadDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>Apparel_Lilly_RedHeadDress2</defName>
+    <label>Lilly Red Headdress2</label>
+    <description>Red Headdress2</description>
+    <recipeMaker>
+      <displayPriority>205</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_RedHeadDress2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_RedHeadDress2</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>Apparel_Lilly_RedHeadDress3</defName>
+    <label>Lilly Red Headdress3</label>
+    <description>Red Headdress3</description>
+    <recipeMaker>
+      <displayPriority>205</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_RedHeadDress3</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_RedHeadDress3</wornGraphicPath>
     </apparel>
   </ThingDef>
 
