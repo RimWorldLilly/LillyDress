@@ -148,6 +148,28 @@
     </apparel>
   </ThingDef>
 
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_RedDress2</defName>
+    <label>Lilly red dress2</label>
+    <description>Red dress2</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_RedDress2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_RedDress2</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
   <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
     <defName>Apparel_Lilly_GreenDress</defName>
     <label>Lilly green dress</label>
