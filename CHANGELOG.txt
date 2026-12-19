@@ -1,3 +1,6 @@
+v1.2.31
+- [문서] About.xml의 modVersion을 누적 커밋 수 규칙에 맞춰 1.2.31로 갱신
+
 v1.2.16
 - Replaced the opaque cloth face mask artwork with clear transparent goggles.
 - Changed the item to cover the Eyes body part group only; the mouth and lower face remain uncovered.
