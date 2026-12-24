@@ -1,3 +1,7 @@
+v1.2.35
+- [수정] 기존 LillyDress의 PackageId를 Lilly.Clothes에서 Lilly.Dress로 변경해 새 Lilly-Clothes 모드와 식별자를 분리
+- [문서] About.xml의 modVersion을 기본 브랜치 누적 커밋 수에 맞춰 1.2.35로 갱신
+
 v1.2.34
 - Update
 

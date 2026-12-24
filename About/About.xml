@@ -2,7 +2,7 @@
 <ModMetaData>
   <name>Lilly Clothes</name>
   <author>Lilly</author>
-  <packageId>Lilly.Clothes</packageId>
+  <packageId>Lilly.Dress</packageId>
   <url>https://github.com/RimWorldLilly/LillyDress</url>
   <modIconPath>Lilly_64</modIconPath>
   <supportedVersions>
@@ -68,5 +68,5 @@ More details &amp; source code: https://github.com/RimWorldLilly/LillyDress#read
   <loadAfter>
     <li>miho.fortifiedoutremer.git.github</li>
   </loadAfter>
-  <modVersion IgnoreIfNoMatchingField="True">1.2.34</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.2.35</modVersion>
 </ModMetaData>
