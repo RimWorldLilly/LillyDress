@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- 모든 릴리 의류의 공통 기반 -->
+  <ThingDef Name="ZXCostumesApparelBase_Lilly" ParentName="ApparelMakeableBase" Abstract="True">
+    <useHitPoints>true</useHitPoints>
+    <generateCommonality>0</generateCommonality>
+    <generateAllowChance>0</generateAllowChance>
+    <tradeability>Sellable</tradeability>
+    <techLevel>Medieval</techLevel>
+    <comps Inherit="False">
+      <li Class="CompProperties_Forbiddable" />
+      <li>
+        <compClass>CompQuality</compClass>
+      </li>
+      <li>
+        <compClass>CompColorable</compClass>
+      </li>
+    </comps>
+    <statBases>
+      <WorkToMake>1</WorkToMake>
+      <MaxHitPoints>10000</MaxHitPoints>
+      <Mass>0</Mass>
+      <Beauty>10</Beauty>
+      <EquipDelay>0</EquipDelay>
+      <Insulation_Cold>100</Insulation_Cold>
+      <Insulation_Heat>100</Insulation_Heat>
+      <ArmorRating_Sharp>0.125</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.125</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.125</ArmorRating_Heat>
+      <Flammability>0</Flammability>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <equippedStatOffsets>
+      <!-- 모든 릴리 의류: 환경 독성 저항 100% -->
+      <ToxicEnvironmentResistance>1.0</ToxicEnvironmentResistance>
+      <!-- Odyssey 진공 저항 -->
+      <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+      <!-- 이동속도 증가 -->
+      <MoveSpeed>100</MoveSpeed>
+    </equippedStatOffsets>
+    <apparel>
+      <!-- Biotech 독성 가스의 눈/입 자극 노출 면역 -->
+      <immuneToToxGasExposure MayRequire="Ludeon.RimWorld.Biotech">true</immuneToToxGasExposure>
+    </apparel>
+    <colorGenerator Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(1,1,1,1)</only>
+        </li>
+      </options>
+    </colorGenerator>
+    <tradeTags>
+      <li>BasicClothing</li>
+      <li>Clothing</li>
+      <li>Armor</li>
+    </tradeTags>
+    <tickerType>Normal</tickerType>
+    <thingCategories Inherit="False">
+      <li>Lilly_Costumes_Category</li>
+    </thingCategories>
+  </ThingDef>
+
+  <!-- 머리 장비 공통 기반 -->
+  <ThingDef Name="ZXCostumesApparelHeadBase_Lilly" ParentName="ZXCostumesApparelBase_Lilly" Abstract="True">
+    <apparel>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <wearPerDay>0</wearPerDay>
+      <!-- <gender>Female</gender> -->
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>Royal</li>
+        <li>RoyalTier2</li>
+        <li>RoyalTier3</li>
+        <li>RoyalTier5</li>
+        <li>RoyalTier6</li>
+        <li>RoyalTier7</li>
+      </tags>
+      <layers>
+        <li>Overhead</li>
+      </layers>
+      <bodyPartGroups>
+        <li>FullHead</li>
+        <li>UpperHead</li>
+        <li>Eyes</li>
+        <li>Mouth</li>
+        <li>Teeth</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+
+  <!-- 드레스 및 의류 공통 기반 -->
+  <ThingDef Name="ZXCostumesApparelClothingBase_Lilly" ParentName="ZXCostumesApparelBase_Lilly" Abstract="True">
+    <apparel>
+      <canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+      <wearPerDay>0</wearPerDay>
+      <!-- <gender>Female</gender> -->
+      <shellRenderedBehindHead>true</shellRenderedBehindHead>
+      <developmentalStageFilter>Adult</developmentalStageFilter>
+      <useWornGraphicMask>true</useWornGraphicMask>
+      <tags>
+        <li>Royal</li>
+        <li>RoyalTier2</li>
+        <li>RoyalTier3</li>
+        <li>RoyalTier5</li>
+        <li>RoyalTier6</li>
+        <li>RoyalTier7</li>
+      </tags>
+      <layers>
+        <li>Lilly_Layer_Outer</li>
+      </layers>
+      <bodyPartGroups>
+        <li>Neck</li>
+        <li>Torso</li>
+        <li>Shoulders</li>
+        <li>Arms</li>
+        <li>Hands</li>
+        <li>LeftHand</li>
+        <li>RightHand</li>
+        <li>MiddleFingers</li>
+        <li>Waist</li>
+        <li>Legs</li>
+        <li>Feet</li>
+      </bodyPartGroups>
+    </apparel>
+  </ThingDef>
+</Defs>

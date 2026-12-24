@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>LillyMaidDressCl</defName>
+    <label>Lolita maid dress Cl</label>
+    <description>A white and black Classic Lolita maid dress with puffy sleeves, a rose-trimmed corset bodice, and a lace-trimmed apron.</description>
+    <recipeMaker>
+      <displayPriority>212</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Cl/LillyMaidDressCl</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Cl/LillyMaidDressCl</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelHeadBase_Lilly">
+    <defName>LillyMaidHeaddressCl</defName>
+    <label>Lolita maid headdress Cl</label>
+    <description>A white lace Classic Lolita maid headdress with a black ribbon bow and rose accent.</description>
+    <recipeMaker>
+      <displayPriority>212</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Cl/LillyMaidHeaddressCl</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <uiIconScale>1.4</uiIconScale>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Cl/LillyMaidHeaddressCl</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+</Defs>

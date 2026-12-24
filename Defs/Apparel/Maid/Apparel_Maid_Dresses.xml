@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>ZA_Maid_L_Lilly</defName>
+    <label>Maid dress Luna Lilly</label>
+    <description>Maid dress Luna Lilly</description>
+    <recipeMaker>
+      <displayPriority>20</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Luna/ZA_Maid_L</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>CutoutComplex</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Luna/ZA_Maid_L</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Maid_lilly</defName>
+    <label>maid dress Lilly</label>
+    <description>maid dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/Classic/Maid</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/Classic/Maid</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_ChefMaid_lilly</defName>
+    <label>ChefMaid dress Lilly</label>
+    <description>ChefMaid dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/ChefMaid/ChefMaid</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/ChefMaid/ChefMaid</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_CleanerMaid_lilly</defName>
+    <label>CleanerMaid dress Lilly</label>
+    <description>CleanerMaid dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Maid/CleanerMaid/CleanerMaid</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Maid/CleanerMaid/CleanerMaid</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_BlueDress</defName>
+    <label>Lilly blue dress</label>
+    <description>Blue dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_BlueDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_BlueDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_BlueDress2</defName>
+    <label>Lilly blue dress2</label>
+    <description>Blue dress2</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_BlueDress2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_BlueDress2</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_RedDress</defName>
+    <label>Lilly red dress</label>
+    <description>Red dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_RedDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_RedDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_RedDress2</defName>
+    <label>Lilly red dress2</label>
+    <description>Red dress2</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_RedDress2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_RedDress2</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_GreenDress</defName>
+    <label>Lilly green dress</label>
+    <description>Green dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_GreenDress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_GreenDress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+  <ThingDef ParentName="ZXCostumesApparelClothingBase_Lilly">
+    <defName>Apparel_Lilly_Dress</defName>
+    <label>Lilly Dress</label>
+    <description>dress</description>
+    <recipeMaker>
+      <displayPriority>208</displayPriority>
+    </recipeMaker>
+    <graphicData>
+      <texPath>Apparel/Lilly/Lilly_Dress</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <shaderType>Cutout</shaderType>
+      <color>(1,1,1,1)</color>
+    </graphicData>
+    <costList>
+      <Cloth>1</Cloth>
+    </costList>
+    <apparel>
+      <wornGraphicPath>Apparel/Lilly/Lilly_Dress</wornGraphicPath>
+    </apparel>
+  </ThingDef>
+
+</Defs>
