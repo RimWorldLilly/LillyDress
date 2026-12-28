@@ -8,65 +8,37 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <description>한국어
-Lilly Clothes는 RimWorld 1.7용 의류·머리 장식 추가 모드입니다. 메이드 의상과 고딕 로리타 스타일 의상을 중심으로 여러 디자인과 색상 변형을 추가합니다. XML Def와 텍스처로 구성되어 있으며 별도의 C# 코드나 Harmony 패치를 사용하지 않습니다.
+  <description>[한국어]
+Lilly Clothes는 RimWorld 1.7용 의류·머리 장식 콘텐츠 모드입니다. 메이드 의상, 고딕 로리타 스타일, 드레스 및 여러 색상 변형과 11종의 헤어스타일을 추가합니다. 별도 C# 코드나 Harmony 패치는 사용하지 않습니다.
 
-[추가 의상]
-• 메이드 의상: 클래식 메이드 드레스와 머리 장식, 셰프 메이드 및 클리너 메이드 의상, 루나 메이드 세트 등을 포함합니다.
-• 로리타 메이드 변형: CP(검정·와인 레드와 크림 레이스), Cl(흰색·검정과 장미 장식), GPT(라벤더·로즈), Gm(풍성한 스커트와 프릴), KC(초콜릿 브라운·크림 레이스·더스티 로즈), ZC(네이비·화이트·골드 장식) 디자인의 드레스와 대응 머리 장식을 추가합니다.
-• 기타 드레스: 파랑·빨강·초록 계열 등 Lilly 이름의 별도 드레스와 머리 장식 Def도 포함합니다.
-• Biotech 선택 콘텐츠: Biotech가 설치된 경우 메이드 머리 장식 기반의 방독면 변형을 사용할 수 있습니다.
+[사용 방법]
+1. 모드를 활성화하면 추가 의류와 머리 장식이 게임의 일반 의류 콘텐츠에 등록됩니다.
+2. 재봉 작업대에서 의류 제작 명령을 추가하고 Lilly Clothes 의상 이름을 검색해 제작할 수 있습니다. 각 의류의 제작 재료는 해당 레시피를 확인하세요. 확인된 메이드 의상 레시피는 천 1개를 사용합니다.
+3. 제작한 의류를 폰에게 일반 장비처럼 착용시키면 됩니다. 전용 모드 설정 창이나 별도 조작은 필요하지 않습니다.
 
-[공통 장비 특성]
-의류와 머리 장식은 Lilly 전용 공통 Def를 상속합니다. 공통 기반에는 다음과 같은 치트 성격의 수치가 설정되어 있습니다.
-• 이동 속도 +100, 독성 환경 저항 100%, 추위/더위 단열 100.
-• 날카로움·둔기·열기 방어 수치 각각 0.125.
-• 최대 내구도 10,000, 질량 0, 불이 붙지 않음, 자연 열화율 0.
-• Odyssey가 설치된 경우 진공 저항 100%가 적용됩니다.
-• Biotech가 설치된 경우 독성 가스 노출 면역 설정이 적용됩니다.
-이 수치는 일반 바닐라 의류의 밸런스를 따르는 장비가 아니라 강력한 치트 의류를 의도한 설정입니다. 실제 개별 Def가 상속 또는 별도 값을 변경할 수 있습니다.
+[콘텐츠 및 주의]
+메이드, 셰프 메이드, 클리너 메이드, 루나 메이드, 고딕 로리타 디자인(CP, Cl, GPT, Gm, KC, ZC) 및 기타 드레스와 머리 장식을 포함합니다. Biotech 방독면 변형과 Odyssey 진공 저항 등 DLC 연동 효과는 해당 DLC가 활성화된 경우에만 적용됩니다. 공통 의류 수치는 바닐라 밸런스가 아닌 치트 성격으로 설정되어 있습니다. 기본 의상은 얇은 체형(Thin)을 기준으로 제작되어 다른 체형에서는 외형이 맞지 않을 수 있습니다.
 
-[제작 및 호환성]
-• 의류의 제작법과 재료는 각 ThingDef에 정의된 값을 따릅니다. 확인된 메이드 의상 Def는 천 1개를 제작 비용으로 사용합니다.
-• RimWorld 1.7을 대상으로 합니다. Odyssey와 Biotech 관련 효과는 각 DLC가 있을 때만 사용됩니다.
-• 이 모드는 의류 콘텐츠를 추가하는 XML 모드이며 Harmony 의존성은 없습니다.
+[English]
+Lilly Clothes is a RimWorld 1.7 apparel and headwear content mod. It adds maid outfits, Gothic Lolita-inspired clothing, dress variants, and 11 hairstyles. It does not use a custom C# assembly or Harmony patches.
 
-[원본 및 참고 링크]
-의상 이미지와 디자인을 확인하기 위한 참고 출처:
-• https://steamcommunity.com/sharedfiles/filedetails/?id=3713881878
-• https://steamcommunity.com/sharedfiles/filedetails/?id=1498756997
-• https://steamcommunity.com/sharedfiles/filedetails/?id=3724806947
+[How to use]
+1. Enable the mod to register its apparel and headwear with the game's regular clothing content.
+2. At a tailoring workbench, add a clothing bill and search for the Lilly Clothes apparel by name. Check each recipe for its material cost; the reviewed maid apparel recipes use one Cloth.
+3. Equip the crafted apparel on a pawn through the normal gear interface. No separate mod settings window or special command is required.
 
-English
-Lilly Clothes is a RimWorld 1.7 apparel and headwear mod focused on maid outfits and Gothic Lolita-inspired designs. It adds multiple clothing styles and color variants through XML ThingDefs and textures; it does not use a custom C# assembly or Harmony patches.
+[Content and limitations]
+Includes classic, Chef, Cleaner, and Luna maid outfits; Gothic Lolita variants (CP, Cl, GPT, Gm, KC, ZC); and additional dresses and headwear. Biotech gas-mask variants and Odyssey vacuum-resistance effects are available only when the respective DLC is active. Shared apparel stats are intentionally cheat-style rather than vanilla-balanced. The garments are designed around the Thin body type and may not align correctly on other body types.
 
-[Apparel included]
-• Maid clothing: classic maid dresses and headdresses, Chef Maid and Cleaner Maid outfits, and the Luna maid set.
-• Lolita maid variants: CP (black and wine red with cream lace), Cl (white and black with rose details), GPT (lavender and rose), Gm (full skirt and delicate frills), KC (chocolate brown with cream lace and dusty-rose bows), and ZC (navy, white, and gold trim). Matching headdresses are included for the themed sets.
-• Other dresses: additional Lilly blue, red, and green dress definitions and matching headwear.
-• Optional Biotech content: a maid-headwear-based gas-mask variant is available when Biotech is installed.
+[Original design references]
+https://steamcommunity.com/sharedfiles/filedetails/?id=3713881878
+https://steamcommunity.com/sharedfiles/filedetails/?id=1498756997
+https://steamcommunity.com/sharedfiles/filedetails/?id=3724806947
 
-[Shared apparel stats]
-Clothing and headwear inherit Lilly-specific base ThingDefs. Their shared base values include:
-• Move Speed +100, 100% toxic-environment resistance, and 100 cold/heat insulation.
-• Sharp, blunt, and heat armor ratings of 0.125 each.
-• 10,000 maximum hit points, zero mass, zero flammability, and zero deterioration rate.
-• 100% vacuum resistance when Odyssey is installed.
-• Biotech toxic-gas exposure immunity when Biotech is installed.
-These are intentionally cheat-style apparel values rather than vanilla-balanced clothing stats. Individual ThingDefs may override inherited values.
-
-[Crafting and compatibility]
-Crafting recipes and materials follow each apparel ThingDef. The reviewed maid apparel definitions use one Cloth as their recipe cost. The mod targets RimWorld 1.7. Odyssey and Biotech-specific properties apply only when their respective DLCs are present. This is XML apparel content and does not require Harmony.
-
-[Original / reference links]
-The following Steam Workshop items are retained as references for the clothing designs:
-• https://steamcommunity.com/sharedfiles/filedetails/?id=3713881878
-• https://steamcommunity.com/sharedfiles/filedetails/?id=1498756997
-• https://steamcommunity.com/sharedfiles/filedetails/?id=3724806947
-
-More details &amp; source code: https://github.com/RimWorldLilly/LillyDress#readme</description>
+[More details]
+https://github.com/RimWorldLilly/LillyDress#readme</description>
   <loadAfter>
     <li>miho.fortifiedoutremer.git.github</li>
   </loadAfter>
-  <modVersion IgnoreIfNoMatchingField="True">1.2.36</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.2.37</modVersion>
 </ModMetaData>
